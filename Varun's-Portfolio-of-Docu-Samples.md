@@ -9,3 +9,5 @@ Here is my documentation
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
+![this is a image](https://github.com/Varunr1996/user-assistance-varun/blob/main/nature-3082832__340.webp)
+
